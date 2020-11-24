@@ -72,7 +72,17 @@ pip install websockets requests pyzbar imutils opencv-python
 
 ### Flashing the XDK
 
-- Import the `xdk-110` folder as a project into the XDK workbench
+- Open the XDK Workbench and go to `New > Project ... > XDK > Eclipse Mita Project` and call it `argos-delivery`.
+- Now replace the file `application.mita` with the file found in the repo under `xdk-110/application.mita`
+- enter your WiFi credentials under `setup network`
+
+```
+setup network : WLAN {
+    authentication = Personal(psk='your-wifi-password');
+    ssid = 'your-wifi-name';
+}
+```
+
 - Attach your XDK to your computer and turn it on
 - Right-click on project root folder, hit `clean project`, then `build project`, then `Flash`
 - (feel free to make any changes to the logic in `application.mita`, but be sure to repeat step 2)
