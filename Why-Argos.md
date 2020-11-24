@@ -1,11 +1,11 @@
 # The idea behind Argos Delivery
 
-Argos Delivery tries to solve the problem of not only _where_ a package is (there are already solutions that let you track a delivery), but rather _what state_ a delivery is in.
+Argos Delivery tries to solve the problem of not only knowing _where_ a package is (there are already solutions that let you track a delivery), but rather _what state_ a delivery is in.
 
 > **Wouldn't it be nice if we didn't have to trust the word of a delivery company that the package hasn't been dropped, but instead the packet _itself_ would tell us the immutable truth?**
 
-When scanning a package for delivery, we're essentially creating a `Digital Twin` of our real-world package.
-The real package now senses its state and mirrors important actions to its digitial twin on the IOTA ledger.
+By scanning a package for delivery and writing its state to the Tangle, we're essentially creating a _"digital twin"_ of our real-world package.
+The real-world package now starts to sense its current state via sensors and mirrors important actions to its digitial twin on the IOTA ledger.
 
 ### Name and logo
 
