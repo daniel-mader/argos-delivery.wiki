@@ -12,3 +12,5 @@ In the case of a package drop, the Argos frontend allows to see where and when t
 Thus, Argos can help make deliveries safer for the receiver and better traceable for the sender. Also, insurance issues in case of a damage or loss can be settled easier due to more reliable data available.
 
 Read more about the installation and background in the [wiki](https://github.com/daniel-mader/argos-delivery/wiki).
+
+[Click here to watch a demo video](https://www.youtube.com/watch?v=ujJjL0pOpYE).
